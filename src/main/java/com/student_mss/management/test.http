@@ -1,0 +1,8 @@
+### Add a student
+POST http://localhost:8080/students
+Content-Type: application/json
+
+{
+  "name": "Lateef",
+  "age": 20
+}
